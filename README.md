@@ -10,6 +10,7 @@ I like finding the weak point before someone else does, then fixing it properly.
 - 📋 GRC aligned with Saudi frameworks: NCA ECC, SAMA CSF
 
 ## Projects
+- **[Malath | ملاذ](https://github.com)** ([Live Demo](https://github.io)): Arabic family cyber safety & children digital awareness platform (offline-ready PWA, zero tracking)
 - **[Yaqza | يقظة](https://github.com)** ([Live Demo](https://streamlit.app)): Arabic cybersecurity & compliance learning game built with Python & Streamlit, inspired by NCA ECC principles
 - **[api-security-bola-lab](https://github.com/Hussa-Almusayab/api-security-bola-lab):** an educational lab for BOLA (vulnerable vs. fixed)
 - **[Deepfake Detection System](https://github.com/Hussa-Almusayab/Deepfake-Detection-App)** ([Live Demo](https://streamlit.app)): bilingual Streamlit app, FaceForensics++ baseline (team of 6)
